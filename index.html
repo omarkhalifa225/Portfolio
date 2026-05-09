@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=Space+Mono:wght@400;700&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="style/bootstrap.min.css">
+  <link rel="stylesheet" href="style/style.css">
+    <title>Document</title>
+</head>
+<body>
+ <!-- ══ NAVBAR ══ -->
+<nav id="navbar">
+  <a href="#home" class="nav-logo mx-md-5">Omar_Dev<em>.</em></a>
+  <ul class="nav-links">
+    <li><a href="#home" class="active">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#certifications">Certs</a></li>
+    <li><a href="#contact-wrapper">Contact</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- mobile menu -->
+<div class="mobile-menu" id="mobileMenu" role="dialog" aria-label="Navigation">
+  <a href="#home"            onclick="closeM()">Home</a>
+  <a href="#about"           onclick="closeM()">About</a>
+  <a href="#projects"        onclick="closeM()">Projects</a>
+  <a href="#certifications"  onclick="closeM()">Certs</a>
+  <a href="#contact-wrapper" onclick="closeM()">Contact</a>
+</div>
+
+<!-- ══ HERO ══ -->
+<header id="home">
+  <div class="grid-bg" aria-hidden="true"></div>
+  <div class="orb orb-1" aria-hidden="true"></div>
+  <div class="orb orb-2" aria-hidden="true"></div>
+  <div class="hero">
+  <div class="hero-content">
+    <div class="hero-tag"><div class="dot"></div>Open to Opportunities</div>
+
+    <h1 class="hero-name">
+      <span class="line1">Omar Khalifa</span>
+      <span class="line2">Mohamed</span>
+    </h1>
+
+    <p class="hero-role" aria-live="polite">
+      &lt;&nbsp;<span class="typing" id="typeTxt"></span><span class="cursor" aria-hidden="true">|</span>&nbsp;/&gt;
+    </p>
+
+    <p class="hero-bio">
+      Software developer specialized in building
+      <strong>modern user interfaces</strong>
+      and powerful systems using Java. Deep expertise in large-scale
+      <strong>database management</strong> and data architecture design.
+    </p>
+
+    <div class="hero-actions">
+      <a href="#projects" class="btn btn-primary"><i class="fas fa-rocket" aria-hidden="true"></i>View Projects</a>
+      <a href="#contact-wrapper" class="btn btn-outline"><i class="fas fa-paper-plane" aria-hidden="true"></i>Contact Me</a>
+    </div>
+
+    <div class="hero-stats">
+      <div><span class="stat-num">3+</span><span class="stat-lbl">Tech Stacks</span></div>
+      <div><span class="stat-num">5+</span><span class="stat-lbl">Projects Built</span></div>
+      <div><span class="stat-num">2</span><span class="stat-lbl">Core Languages</span></div>
+    </div>
+
+    <!-- mobile socials row -->
+    <div class="hero-socials-mob">
+      <a href="https://www.linkedin.com/in/omar-khalifa-790564360" target="_blank" rel="noopener" class="soc-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+      <a href="https://github.com/omarkhalifa225"                  target="_blank" rel="noopener" class="soc-link gh" aria-label="GitHub"><i class="fab fa-github"></i></a>
+      <a href="mailto:omarkhalifa7633@gmail.com"                                                  class="soc-link em" aria-label="Email"><i class="fas fa-envelope"></i></a>
+    </div>
+
+      <!-- sidebar socials — desktop -->
+  <div class="hero-socials" aria-label="Social links">
+    <a href="https://www.linkedin.com/in/omar-khalifa-790564360" target="_blank" rel="noopener" class="soc-link" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+    <a href="https://github.com/omarkhalifa225"                  target="_blank" rel="noopener" class="soc-link gh" title="GitHub"><i class="fab fa-github"></i></a>
+    <a href="mailto:omarkhalifa7633@gmail.com"                                                   class="soc-link em" title="Email"><i class="fas fa-envelope"></i></a>
+  </div>
+  </div>
+    <div class="hero_Img">
+    <img class="img-fluid rounded-circle" src="Image/file_00000000a2f0620a975855652160793e.png" alt="">
+  </div>
+</div>
+
+  <div class="scroll-hint" aria-hidden="true"><i class="fas fa-chevron-down"></i>scroll</div>
+</header>
+
+<div class="section-divider"></div>
+
+<!-- ══ ABOUT ══ -->
+<section class="section-wrap" id="about">
+  <div class="section-label reveal">About Me</div>
+  <h2 class="section-title reveal d1">Who I <span>Am</span></h2>
+
+  <div class="about-grid">
+    <div class="reveal-l">
+      <div class="about-text">
+        <p>I'm <strong>Omar Khalifa Mohamed</strong>, a passionate <strong>Frontend Developer</strong> with solid expertise in <strong>Java</strong> and enterprise database systems.</p>
+        <p>I thrive at the intersection of elegant UI and robust backend logic — building interfaces that not only look exceptional but perform flawlessly under pressure.</p>
+        <p>My vision is always to merge programming efficiency with innovative visual design, delivering exceptional user experiences and complete, integrated technical solutions.</p>
+      </div>
+      <div class="about-highlight">
+        <div class="about-highlight-icon"><i class="fas fa-code" aria-hidden="true"></i></div>
+        <div class="about-highlight-text">
+          <strong>Frontend Developer | Java &amp; Database</strong>
+          Building modern interfaces backed by powerful Java systems and optimised Oracle databases.
+        </div>
+      </div>
+    </div>
+
+    <div class="reveal-r">
+      <div class="skills-cat">
+        <div class="skills-cat-lbl">Languages</div>
+        <div class="skills-row">
+          <span class="sk c">Java</span>
+          <span class="sk c">JavaScript</span>
+        </div>
+      </div>
+      <div class="skills-cat">
+        <div class="skills-cat-lbl">Frontend</div>
+        <div class="skills-row">
+          <span class="sk p">HTML5</span>
+          <span class="sk p">CSS3</span>
+          <span class="sk p">React</span>
+          <span class="sk p">JavaFX</span>
+        </div>
+      </div>
+      <div class="skills-cat">
+        <div class="skills-cat-lbl">Backend &amp; Database</div>
+        <div class="skills-row">
+          <span class="sk g">Oracle Server</span>
+          <span class="sk g">Apex</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- ══ PROJECTS ══ -->
+<section class="section-wrap" id="projects">
+  <div class="section-label reveal">What I've Built</div>
+  <h2 class="section-title reveal d1">Featured <span>Projects</span></h2>
+
+  <div class="projects-grid">
+
+    <div class="proj-card reveal d1">
+      <div class="proj-img">
+        <div class="proj-img-bg gi1"></div>
+        <div class="proj-pattern"></div>
+        <div class="proj-ico" style="color:var(--cyan)"><i class="fas fa-tasks"></i></div>
+        <div class="proj-glow pg1"></div>
+      </div>
+      <div class="proj-body">
+        <div class="proj-num">01 — PROJECT</div>
+        <h3 class="proj-title">TaskFlow Pro</h3>
+        <p class="proj-desc">A full-stack task management system with real-time collaboration, drag-and-drop Kanban boards, role-based access control, and a detailed analytics dashboard.</p>
+        <div class="proj-tags">
+          <span class="proj-tag">React</span>
+          <span class="proj-tag">Java</span>
+          <span class="proj-tag">Oracle DB</span>
+          <span class="proj-tag">JavaScript</span>
+        </div>
+        <a href="https://github.com/omarkhalifa225" class="proj-link" target="_blank" rel="noopener">
+          <i class="fab fa-github"></i> View Code <i class="fas fa-arrow-right"></i>
+        </a>
+      </div>
+    </div>
+
+    <div class="proj-card reveal d2">
+      <div class="proj-img">
+        <div class="proj-img-bg gi2"></div>
+        <div class="proj-pattern"></div>
+        <div class="proj-ico" style="color:var(--purple)"><i class="fas fa-database"></i></div>
+        <div class="proj-glow pg2"></div>
+      </div>
+      <div class="proj-body">
+        <div class="proj-num">02 — PROJECT</div>
+        <h3 class="proj-title">DataVault</h3>
+        <p class="proj-desc">Enterprise-grade database management system with an advanced visual query builder, live data visualization dashboards, and automated backup &amp; restore pipelines built with JavaFX.</p>
+        <div class="proj-tags">
+          <span class="proj-tag">JavaFX</span>
+          <span class="proj-tag">Oracle Server</span>
+          <span class="proj-tag">Apex</span>
+          <span class="proj-tag">Java</span>
+        </div>
+        <a href="https://github.com/omarkhalifa225" class="proj-link" target="_blank" rel="noopener">
+          <i class="fab fa-github"></i> View Code <i class="fas fa-arrow-right"></i>
+        </a>
+      </div>
+    </div>
+
+    <div class="proj-card reveal d3">
+      <div class="proj-img">
+        <div class="proj-img-bg gi3"></div>
+        <div class="proj-pattern"></div>
+        <div class="proj-ico" style="color:var(--green)"><i class="fas fa-shopping-bag"></i></div>
+        <div class="proj-glow pg3"></div>
+      </div>
+      <div class="proj-body">
+        <div class="proj-num">03 — PROJECT</div>
+        <h3 class="proj-title">ShopSphere</h3>
+        <p class="proj-desc">A modern e-commerce platform with a fully responsive React frontend, Java-powered REST API, and an Oracle database handling products, orders, and thousands of concurrent users.</p>
+        <div class="proj-tags">
+          <span class="proj-tag">React</span>
+          <span class="proj-tag">Java</span>
+          <span class="proj-tag">JavaScript</span>
+          <span class="proj-tag">CSS3</span>
+        </div>
+        <a href="https://github.com/omarkhalifa225" class="proj-link" target="_blank" rel="noopener">
+          <i class="fab fa-github"></i> View Code <i class="fas fa-arrow-right"></i>
+        </a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- ══ CERTIFICATIONS ══ -->
+<section class="section-wrap" id="certifications">
+  <div class="section-label reveal">Oracle Academy</div>
+  <h2 class="section-title reveal d1">My <span>Certifications</span></h2>
+
+  <div class="certs-summary reveal d2">
+    <div class="certs-sum-item">
+      <span class="certs-sum-num">8</span>
+      <span class="certs-sum-lbl">Certificates</span>
+    </div>
+    <div class="certs-sum-item">
+      <span class="certs-sum-num">3</span>
+      <span class="certs-sum-lbl">Tracks</span>
+    </div>
+    <div class="certs-sum-item">
+      <span class="certs-sum-num">Oracle</span>
+      <span class="certs-sum-lbl">Issuer</span>
+    </div>
+  </div>
+
+  <div class="certs-grid">
+
+    <!-- Java Track -->
+    <div class="cert-card java-card reveal d1">
+      <div class="cert-icon"><i class="fab fa-java"></i></div>
+      <div class="cert-info">
+        <div class="cert-issuer">Oracle Academy</div>
+        <div class="cert-name">Java Foundations</div>
+        <span class="cert-badge"><i class="fas fa-check-circle"></i> Certified</span>
+      </div>
+    </div>
+
+    <div class="cert-card java-card reveal d2">
+      <div class="cert-icon"><i class="fab fa-java"></i></div>
+      <div class="cert-info">
+        <div class="cert-issuer">Oracle Academy</div>
+        <div class="cert-name">Java Fundamentals</div>
+        <span class="cert-badge"><i class="fas fa-check-circle"></i> Certified</span>
+      </div>
+    </div>
+
+    <div class="cert-card java-card reveal d3">
+      <div class="cert-icon"><i class="fab fa-java"></i></div>
+      <div class="cert-info">
+        <div class="cert-issuer">Oracle Academy</div>
+        <div class="cert-name">Java Programming</div>
+        <span class="cert-badge"><i class="fas fa-check-circle"></i> Certified</span>
+      </div>
+    </div>
+
+    <!-- Database Track -->
+    <div class="cert-card db-card reveal d1">
+      <div class="cert-icon"><i class="fas fa-database"></i></div>
+      <div class="cert-info">
+        <div class="cert-issuer">Oracle Academy</div>
+        <div class="cert-name">Database Foundation</div>
+        <span class="cert-badge"><i class="fas fa-check-circle"></i> Certified</span>
+      </div>
+    </div>
+
+    <div class="cert-card db-card reveal d2">
+      <div class="cert-icon"><i class="fas fa-database"></i></div>
+      <div class="cert-info">
+        <div class="cert-issuer">Oracle Academy</div>
+        <div class="cert-name">Database Programming with SQL</div>
+        <span class="cert-badge"><i class="fas fa-check-circle"></i> Certified</span>
+      </div>
+    </div>
+
+    <div class="cert-card db-card reveal d3">
+      <div class="cert-icon"><i class="fas fa-database"></i></div>
+      <div class="cert-info">
+        <div class="cert-issuer">Oracle Academy</div>
+        <div class="cert-name">Database Programming with PL/SQL</div>
+        <span class="cert-badge"><i class="fas fa-check-circle"></i> Certified</span>
+      </div>
+    </div>
+
+    <!-- Design & Architecture -->
+    <div class="cert-card design-card reveal d1">
+      <div class="cert-icon"><i class="fas fa-drafting-compass"></i></div>
+      <div class="cert-info">
+        <div class="cert-issuer">Oracle Academy</div>
+        <div class="cert-name">Database Design</div>
+        <span class="cert-badge"><i class="fas fa-check-circle"></i> Certified</span>
+      </div>
+    </div>
+
+    <!-- bonus empty slot styled as "coming soon" -->
+    <div class="cert-card design-card reveal d2" style="opacity:.5; cursor:default;">
+      <div class="cert-icon"><i class="fas fa-plus"></i></div>
+      <div class="cert-info">
+        <div class="cert-issuer">Coming Soon</div>
+        <div class="cert-name">More Certifications</div>
+        <span class="cert-badge"><i class="fas fa-clock"></i> In Progress</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- ══ CONTACT ══ -->
+<section id="contact-wrapper">
+  <div class="section-wrap">
+    <div class="section-label reveal">Get In Touch</div>
+    <h2 class="section-title reveal d1">Let's <span>Connect</span></h2>
+
+    <div class="contact-grid">
+      <div class="reveal-l">
+        <h3 class="contact-info-title">Have a project in mind?</h3>
+        <p class="contact-info-text">
+          I'm always open to discussing new opportunities, collaborations, or ideas.
+          Fill out the form and your message will land directly in my WhatsApp.
+        </p>
+        <div class="contact-details">
+          <a href="mailto:omarkhalifa7633@gmail.com" class="contact-detail" title="Email">
+            <div class="cd-icon"><i class="fas fa-envelope"></i></div>
+          </a>
+          <a href="https://www.linkedin.com/in/omar-khalifa-790564360" target="_blank" rel="noopener" class="contact-detail" title="LinkedIn">
+            <div class="cd-icon"><i class="fab fa-linkedin-in"></i></div>
+          </a>
+          <a href="https://github.com/omarkhalifa225" target="_blank" rel="noopener" class="contact-detail" title="GitHub">
+            <div class="cd-icon"><i class="fab fa-github"></i></div>
+          </a>
+        </div>
+      </div>
+
+      <div class="reveal-r">
+        <div class="contact-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="cName">Your Name</label>
+              <input type="text" id="cName" placeholder="Ahmed Mohamed" autocomplete="name" />
+            </div>
+            <div class="form-group">
+              <label for="cEmail">Your Email</label>
+              <input type="email" id="cEmail" placeholder="ahmed@email.com" autocomplete="email" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="cMsg">Message</label>
+            <textarea id="cMsg" placeholder="Tell me about your project or idea..."></textarea>
+          </div>
+          <button class="btn-whatsapp" onclick="sendWA()">
+            <i class="fab fa-whatsapp"></i>Send via WhatsApp
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FOOTER ══ -->
+<footer>
+  Designed &amp; Built by <span>Omar Khalifa Mohamed</span> &nbsp;·&nbsp; Frontend Developer &amp; Java Engineer
+</footer>
+
+    <script src="script/script.js"></script>
+    <script src="script/bootstrap.min.js"></script>
+</body>
+</html>
