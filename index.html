@@ -8,9 +8,10 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
   <link rel="stylesheet" href="style/bootstrap.min.css">
   <link rel="stylesheet" href="style/style.css">
-    <title>Document</title>
+    <title>Portfolio</title>
 </head>
 <body>
+  <header>
  <!-- ══ NAVBAR ══ -->
 <nav id="navbar">
   <a href="#home" class="nav-logo mx-md-5">Omar_Dev<em>.</em></a>
@@ -25,7 +26,6 @@
     <span></span><span></span><span></span>
   </button>
 </nav>
-
 <!-- mobile menu -->
 <div class="mobile-menu" id="mobileMenu" role="dialog" aria-label="Navigation">
   <a href="#home"            onclick="closeM()">Home</a>
@@ -36,7 +36,7 @@
 </div>
 
 <!-- ══ HERO ══ -->
-<header id="home">
+<div id="home">
   <div class="grid-bg" aria-hidden="true"></div>
   <div class="orb orb-1" aria-hidden="true"></div>
   <div class="orb orb-2" aria-hidden="true"></div>
@@ -91,10 +91,10 @@
 </div>
 
   <div class="scroll-hint" aria-hidden="true"><i class="fas fa-chevron-down"></i>scroll</div>
-</header>
+</div>
 
 <div class="section-divider"></div>
-
+</header>
 <!-- ══ ABOUT ══ -->
 <section class="section-wrap" id="about">
   <div class="section-label reveal">About Me</div>
@@ -155,69 +155,82 @@
 
     <div class="proj-card reveal d1">
       <div class="proj-img">
-        <div class="proj-img-bg gi1"></div>
-        <div class="proj-pattern"></div>
-        <div class="proj-ico" style="color:var(--cyan)"><i class="fas fa-tasks"></i></div>
-        <div class="proj-glow pg1"></div>
+        <div class="proj-img-bg gi1">
+          <img src="Image/EliteMotors.png" alt="EliteMotors">
+        </div>
       </div>
       <div class="proj-body">
         <div class="proj-num">01 — PROJECT</div>
-        <h3 class="proj-title">TaskFlow Pro</h3>
-        <p class="proj-desc">A full-stack task management system with real-time collaboration, drag-and-drop Kanban boards, role-based access control, and a detailed analytics dashboard.</p>
+        <h3 class="proj-title">Elite Motors</h3>
+        <p class="proj-desc">A high-end web platform for showcasing supercars,
+           featuring a sleek Dark Mode and a smart admin dashboard. I developed a dynamic system that allows administrators to
+            manage inventory in real-time, adjust pricing, and track sales performance and customer satisfaction. This project highlights my ability to build responsive layouts and integrate complex 
+            business logic with a premium UI/UX.</p>
         <div class="proj-tags">
-          <span class="proj-tag">React</span>
-          <span class="proj-tag">Java</span>
-          <span class="proj-tag">Oracle DB</span>
+          <span class="proj-tag">HTML</span>
+          <span class="proj-tag">CSS</span>
+          <span class="proj-tag">BootStrap</span>
           <span class="proj-tag">JavaScript</span>
         </div>
-        <a href="https://github.com/omarkhalifa225" class="proj-link" target="_blank" rel="noopener">
-          <i class="fab fa-github"></i> View Code <i class="fas fa-arrow-right"></i>
+        <a href="https://omarkhalifa225.github.io/Elite_Motors/ " class="proj-link" target="_blank" rel="noopener">
+          <i class="fab fa-github"></i> View Website <i class="fas fa-arrow-right"></i>
         </a>
       </div>
     </div>
 
     <div class="proj-card reveal d2">
       <div class="proj-img">
-        <div class="proj-img-bg gi2"></div>
-        <div class="proj-pattern"></div>
-        <div class="proj-ico" style="color:var(--purple)"><i class="fas fa-database"></i></div>
-        <div class="proj-glow pg2"></div>
+        <div class="proj-img-bg gi2">
+                  <div class="proj-img-bg gi1">
+          <img src="Image/Boke-Story.png" alt="Boke-Story">
+        </div>
+        </div>
+
       </div>
       <div class="proj-body">
         <div class="proj-num">02 — PROJECT</div>
-        <h3 class="proj-title">DataVault</h3>
-        <p class="proj-desc">Enterprise-grade database management system with an advanced visual query builder, live data visualization dashboards, and automated backup &amp; restore pipelines built with JavaFX.</p>
+        <h3 class="proj-title">Book Story</h3>
+        <p class="proj-desc">A modern web platform designed for book enthusiasts to discover and browse a curated collection of literary works. I implemented a clean,
+           reader-focused interface with dynamic scroll reveals and a categorized layout for seamless navigation. This project showcases my proficiency in creating content-heavy
+            websites that maintain high performance and a minimalist aesthetic.</p>
         <div class="proj-tags">
-          <span class="proj-tag">JavaFX</span>
-          <span class="proj-tag">Oracle Server</span>
-          <span class="proj-tag">Apex</span>
-          <span class="proj-tag">Java</span>
+          <span class="proj-tag">HTML</span>
+          <span class="proj-tag">CSS</span>
+          <span class="proj-tag">BootStrap</span>
+          <span class="proj-tag">JavaScript</span>
         </div>
-        <a href="https://github.com/omarkhalifa225" class="proj-link" target="_blank" rel="noopener">
-          <i class="fab fa-github"></i> View Code <i class="fas fa-arrow-right"></i>
+        <a href="https://omarkhalifa225.github.io/Book-Story/" class="proj-link" target="_blank" rel="noopener">
+          <i class="fab fa-github"></i> View Website <i class="fas fa-arrow-right"></i>
         </a>
       </div>
     </div>
 
     <div class="proj-card reveal d3">
       <div class="proj-img">
-        <div class="proj-img-bg gi3"></div>
-        <div class="proj-pattern"></div>
-        <div class="proj-ico" style="color:var(--green)"><i class="fas fa-shopping-bag"></i></div>
-        <div class="proj-glow pg3"></div>
+        <div class="proj-img-bg gi3">
+                  <div class="proj-img-bg gi1">
+          <img src="Image/Bekary.png" alt="Bekary">
+        </div>
+        </div>
+
       </div>
       <div class="proj-body">
         <div class="proj-num">03 — PROJECT</div>
-        <h3 class="proj-title">ShopSphere</h3>
-        <p class="proj-desc">A modern e-commerce platform with a fully responsive React frontend, Java-powered REST API, and an Oracle database handling products, orders, and thousands of concurrent users.</p>
+        <h3 class="proj-title">Bakery</h3>
+        <p class="proj-desc">A premium, multi-page website designed for a renowned
+           Amsterdam-based bakery to showcase its artisanal products and store locations. I focused on creating a sophisticated 
+           visual experience that reflects the brand'
+           s heritage, featuring smooth scroll animations and a fully responsive layout. This project demonstrates my 
+           expertise in translating brand identity into a modern, user-f
+           riendly web interface.</p>
         <div class="proj-tags">
-          <span class="proj-tag">React</span>
-          <span class="proj-tag">Java</span>
+          <span class="proj-tag">HTML</span>
+          <span class="proj-tag">CSS</span>
+          <span class="proj-tag">BootStrap</span>
           <span class="proj-tag">JavaScript</span>
-          <span class="proj-tag">CSS3</span>
         </div>
-        <a href="https://github.com/omarkhalifa225" class="proj-link" target="_blank" rel="noopener">
-          <i class="fab fa-github"></i> View Code <i class="fas fa-arrow-right"></i>
+        <a href="https://omarkhalifa225.github.io/Bakery/" class="proj-link" target="_blank" rel="noopener">
+          <i class="fab fa-github"></i> View Website <i class="fas fa-arrow-right"></i>
         </a>
       </div>
     </div>
